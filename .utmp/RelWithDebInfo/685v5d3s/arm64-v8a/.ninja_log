@@ -1,0 +1,10 @@
+# ninja log v5
+37	5083	7681494958503845	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	d857f485ee6c0674
+30	5121	7681494958323806	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	b1e466ed15c2a5de
+1	5139	7681494959173822	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	69745a6ee5ab120c
+24	5284	7681494960903799	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	c084aade77bdddd5
+44	5742	7681494965449207	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	90d0ec59e12749e7
+17	5941	7681494967549232	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1c1db1b2aad41899
+5091	7285	7681494981090894	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	b2fcb0ab7f1af165
+5122	7497	7681494983212520	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5e611d4f09e5a4ec
+7498	7709	7681494985393012	C:/Users/PCRUMAH/Documents/Proyek/TA/AR Otomotif2/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/685v5d3s/obj/arm64-v8a/libgame.so	39691110fd94556c

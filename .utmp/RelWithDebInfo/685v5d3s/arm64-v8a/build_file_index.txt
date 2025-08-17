@@ -1,0 +1,2 @@
+C:\Users\PCRUMAH\Documents\Proyek\TA\AR Otomotif2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\PCRUMAH\Documents\Proyek\TA\AR Otomotif2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

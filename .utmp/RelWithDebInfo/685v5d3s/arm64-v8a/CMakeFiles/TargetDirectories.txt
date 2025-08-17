@@ -1,0 +1,5 @@
+C:/Users/PCRUMAH/Documents/Proyek/TA/AR Otomotif2/.utmp/RelWithDebInfo/685v5d3s/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/PCRUMAH/Documents/Proyek/TA/AR Otomotif2/.utmp/RelWithDebInfo/685v5d3s/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/PCRUMAH/Documents/Proyek/TA/AR Otomotif2/.utmp/RelWithDebInfo/685v5d3s/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/PCRUMAH/Documents/Proyek/TA/AR Otomotif2/.utmp/RelWithDebInfo/685v5d3s/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/PCRUMAH/Documents/Proyek/TA/AR Otomotif2/.utmp/RelWithDebInfo/685v5d3s/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
